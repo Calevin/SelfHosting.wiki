@@ -40,3 +40,8 @@ ingress:
   - hostname: new_service.example.com # SE AGREGA URL DE NUEVO SERVICIO
     service: http://localhost:80
 ```
+
+4) Reiniciar demonio de cloudflared
+```
+sudo systemctl restart cloudflared
+```
